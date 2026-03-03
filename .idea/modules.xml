@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Ejer2.iml" filepath="$PROJECT_DIR$/.idea/Ejer2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ejer2Cafe/ejer2Cafe.iml" filepath="$PROJECT_DIR$/ejer2Cafe/ejer2Cafe.iml" />
+    </modules>
+  </component>
+</project>
